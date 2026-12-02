@@ -89,12 +89,12 @@ Kemudian pilih **Kernel -> Restart & Run All**.
 
 | Model | Data | Accuracy | Precision | Recall | F1-Score |
 |-------|------|----------|-----------|--------|----------|
-| Logistic Regression | Latih | [ISI] | [ISI] | [ISI] | [ISI] |
-| Logistic Regression | Uji | [ISI] | [ISI] | [ISI] | [ISI] |
-| Decision Tree | Latih | [ISI] | [ISI] | [ISI] | [ISI] |
-| Decision Tree | Uji | [ISI] | [ISI] | [ISI] | [ISI] |
+| Logistic Regression | Latih | 72,63% | 68,92% | 70,51% | 69,70% |
+| Logistic Regression | Uji | 73,77% | 68,97% | 74,07% | 71,43% |
+| Decision Tree | Latih | 88,27% | 97,62% | 75,58% | 85,19% |
+| Decision Tree | Uji | 58,20% | 52,94% | 50,00% | 51,43% |
 
-**Kesimpulan singkat:** [bla bla bla].
+**Kesimpulan singkat:** Berdasarkan hasil pengujian, model Logistic Regression memiliki kinerja lebih baik daripada Decission Tree pada seluruh metrik evaluasi, dengan Accuracy sebesar 73,77% dan F1-Score sebesar 71,43%. Sementara itu, Decission Tree menunjukkan perbedaan kinerja yang besar antara data latih dan data uji, sehingga mengindikasikan kemungkinan _overfitting_. Dengan demikian, Logistic Regression lebih sesuai digunakan pada dataset ini, meskipun hasil klasifikasinya masih perlu ditingkatkan.
 
 ## Penggunaan AI
 
