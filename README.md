@@ -15,7 +15,7 @@ Proyek ini membangun dan membandingkan **dua model klasifikasi biner**, yaitu **
 | No | Nama | NIM | Bagian Pekerjaan | Akun GitHub |
 |----|------|-----|------------------|-------------|
 | 1 | Hasnah Putri Aryanti | K1D025067 | Data Understanding (Tahap 2), BAB I, README | hasnahasnul |
-| 2 | Fajar Kurniawan | K1D025060 | Validasi dan Pembersihan Data (Tahap 3-4), BAB III, Daftar Pustaka | ? |
+| 2 | Fajar Kurniawan | K1D025060 | Validasi dan Pembersihan Data (Tahap 3-4), BAB III, Daftar Pustaka | FajarK12345 |
 | 3 | Findy Aulia | K1D025071 | Feature Selection, Transformasi, Label (Tahap 5-7), kompilasi slide, Lampiran 2-3 | findy-droid |
 | 4 | Winny Anindita Natasya | K1D025045 | Pemodelan (Tahap 8), BAB II (landasan teori dan perhitungan manual) | winnyanindita |
 | 5 | Zaneta Widhie Maheswari | K1D025061 | Evaluasi (Tahap 9), BAB IV bagian evaluasi, BAB V | Maheswari1510 |
