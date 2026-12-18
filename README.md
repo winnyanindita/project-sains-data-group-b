@@ -58,19 +58,10 @@ Bukti kontribusi masing-masing anggota dapat ditelusuri melalui riwayat commit r
 
 ## Cara Menjalankan Notebook
 
-**Opsi 1: Google Colab (disarankan)**
+**Google Colab**
 1. Buka `notebook/project_psd.ipynb` di Google Colab (unggah file atau buka langsung dari GitHub).
 2. Jalankan seluruh sel: **Runtime -> Run all**.
 3. Sel pertama otomatis memasang library yang dibutuhkan, dan dataset diambil langsung dari UCI (membutuhkan koneksi internet).
-
-**Opsi 2: Lokal**
-```bash
-git clone [ISI: URL repositori]
-cd [ISI: nama folder repositori]
-pip install pandas numpy matplotlib seaborn scipy scikit-learn xgboost shap ucimlrepo
-jupyter notebook notebook/project_psd.ipynb
-```
-Kemudian pilih **Kernel -> Restart & Run All**.
 
 **Library utama:** pandas, numpy, matplotlib, seaborn, scipy, scikit-learn, xgboost, shap, ucimlrepo. Python 3.10 atau lebih baru. Semua proses acak memakai `random_state=42` sehingga hasil dapat direproduksi.
 
